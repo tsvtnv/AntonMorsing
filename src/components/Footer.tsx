@@ -5,8 +5,8 @@ import { NAV_ITEMS } from '../constants';
 
 export const Footer = () => {
   return (
-    <footer className="bg-secondary border-t border-white/5 pt-20 pb-10 px-6">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+    <footer className="bg-secondary border-t border-white/5 pt-12 sm:pt-20 pb-8 sm:pb-10 px-4 sm:px-6">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 sm:gap-12 mb-12 sm:mb-20">
         <div className="col-span-1 md:col-span-2">
           <Link to="/" className="flex items-center gap-3 mb-8 group">
             <div className="relative w-12 h-12 flex items-center justify-center">

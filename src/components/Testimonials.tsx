@@ -17,7 +17,7 @@ export const Testimonials = () => {
   ];
 
   return (
-    <section className="py-32 px-6 bg-primary">
+    <section className="py-16 sm:py-32 px-4 sm:px-6 bg-primary">
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {quotes.map((quote, i) => (
@@ -27,7 +27,7 @@ export const Testimonials = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.2 }}
-              className="p-12 bg-secondary border border-white/5 rounded-sm relative"
+              className="p-6 sm:p-12 bg-secondary border border-white/5 rounded-sm relative"
             >
               <Quote className="w-12 h-12 text-accent/20 absolute top-8 left-8" />
               <p className="text-xl md:text-2xl text-white font-medium italic mb-8 relative z-10 leading-relaxed">

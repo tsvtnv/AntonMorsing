@@ -8,6 +8,7 @@ import { DigitalAudience } from '../components/DigitalAudience';
 import { Testimonials } from '../components/Testimonials';
 import { ArrowRight, Instagram, Play, Trophy, Users, Zap, ChevronRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { IMAGES, GALLERY_IMAGES } from '../images';
 
 export const Home = () => {
   return (
@@ -19,8 +20,8 @@ export const Home = () => {
       <LatestResults />
 
       {/* About Preview */}
-      <section className="py-32 px-6 relative overflow-hidden">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
+      <section className="py-16 sm:py-32 px-4 sm:px-6 relative overflow-hidden">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 items-center">
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -29,7 +30,7 @@ export const Home = () => {
           >
             <div className="aspect-[4/5] rounded-sm overflow-hidden border border-white/10 relative z-10">
               <img
-                src="https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&q=80&w=1000"
+                src={IMAGES.podiumPortrait}
                 alt="Anton Morsing"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
@@ -46,11 +47,11 @@ export const Home = () => {
             viewport={{ once: true, margin: "-100px" }}
           >
             <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">The Driver</span>
-            <h2 className="text-5xl md:text-7xl font-black mb-8 tracking-tighter leading-none">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black mb-6 sm:mb-8 tracking-tighter leading-none">
               BEYOND THE <br />
               <span className="text-accent italic">FINISH LINE</span>
             </h2>
-            <p className="text-slate-400 text-lg mb-8 leading-relaxed">
+            <p className="text-slate-400 text-base sm:text-lg mb-6 sm:mb-8 leading-relaxed">
               Anton Morsing is more than just a driver. He is a dedicated athlete with a relentless focus on performance, discipline, and building a world-class personal brand. 
               From the first time he sat in a kart to competing at the highest levels of junior formula, the goal has always been clear: excellence.
             </p>
@@ -68,11 +69,11 @@ export const Home = () => {
       <DigitalAudience />
 
       {/* Sponsor Value */}
-      <section className="py-32 px-6 bg-secondary relative">
+      <section className="py-16 sm:py-32 px-4 sm:px-6 bg-secondary relative">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-20">
+          <div className="text-center mb-12 sm:mb-20">
             <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">Partnerships</span>
-            <h2 className="text-5xl md:text-7xl font-black tracking-tighter">WHY PARTNER <span className="text-accent italic">WITH ANTON?</span></h2>
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter">WHY PARTNER <span className="text-accent italic">WITH ANTON?</span></h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -100,7 +101,7 @@ export const Home = () => {
                 viewport={{ once: true }}
                 transition={{ delay: i * 0.1 }}
                 whileHover={{ scale: 1.02, borderColor: 'rgba(34, 197, 94, 0.3)' }}
-                className="p-10 bg-primary/50 border border-white/5 rounded-sm transition-all group cursor-default"
+                className="p-6 sm:p-10 bg-primary/50 border border-white/5 rounded-sm transition-all group cursor-default"
               >
                 <div className="w-12 h-12 bg-accent/10 rounded-sm flex items-center justify-center mb-6 group-hover:bg-accent transition-colors">
                   <item.icon className="w-6 h-6 text-accent group-hover:text-primary transition-colors" />
@@ -116,16 +117,16 @@ export const Home = () => {
       <Testimonials />
 
       {/* Featured Media Preview */}
-      <section className="py-32 px-6">
+      <section className="py-16 sm:py-32 px-4 sm:px-6">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 sm:gap-8 mb-10 sm:mb-16">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
             >
               <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">Visuals</span>
-              <h2 className="text-5xl md:text-7xl font-black tracking-tighter">ON TRACK <span className="text-accent italic">MEDIA</span></h2>
+              <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter">ON TRACK <span className="text-accent italic">MEDIA</span></h2>
             </motion.div>
             <Link
               to="/media"
@@ -136,8 +137,8 @@ export const Home = () => {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {[1, 2, 3, 4].map((i) => (
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2 sm:gap-4">
+            {GALLERY_IMAGES.slice(0, 4).map((img, i) => (
               <motion.div
                 key={i}
                 initial={{ opacity: 0, scale: 0.9 }}
@@ -148,10 +149,9 @@ export const Home = () => {
                 className="aspect-square relative group overflow-hidden rounded-sm cursor-pointer"
               >
                 <img
-                  src={`https://picsum.photos/seed/racing-${i}/800/800`}
-                  alt="Racing media"
+                  src={img.src}
+                  alt={img.alt}
                   className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500"
-                  referrerPolicy="no-referrer"
                 />
                 <div className="absolute inset-0 bg-accent/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <Play className="w-12 h-12 text-white fill-white" />
@@ -163,7 +163,7 @@ export const Home = () => {
       </section>
 
       {/* CTA Banner */}
-      <section className="py-32 px-6 relative overflow-hidden">
+      <section className="py-16 sm:py-32 px-4 sm:px-6 relative overflow-hidden">
         <motion.div 
           initial={{ scale: 1.1 }}
           whileInView={{ scale: 1 }}
@@ -176,7 +176,7 @@ export const Home = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-4xl md:text-6xl font-black text-primary mb-10 tracking-tighter leading-none">
+            <h2 className="text-2xl sm:text-4xl md:text-6xl font-black text-primary mb-8 sm:mb-10 tracking-tighter leading-none">
               READY TO ACCELERATE YOUR BRAND'S GROWTH?
             </h2>
             <Link

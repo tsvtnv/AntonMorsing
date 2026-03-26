@@ -4,26 +4,26 @@ import { Instagram, Users, BarChart3, Globe2 } from 'lucide-react';
 
 export const DigitalAudience = () => {
   return (
-    <section className="py-32 px-6 bg-secondary relative overflow-hidden">
+    <section className="py-16 sm:py-32 px-4 sm:px-6 bg-secondary relative overflow-hidden">
       <div className="absolute top-0 right-0 w-1/2 h-full bg-accent/5 -skew-x-12 translate-x-1/2 z-0" />
       
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-20 items-center">
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
           >
             <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">Reach</span>
-            <h2 className="text-5xl md:text-7xl font-black tracking-tighter mb-8 leading-none">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black tracking-tighter mb-6 sm:mb-8 leading-none">
               DIGITAL <br />
               <span className="text-accent italic">AUDIENCE</span>
             </h2>
-            <p className="text-slate-400 text-lg mb-10 leading-relaxed max-w-lg">
+            <p className="text-slate-400 text-base sm:text-lg mb-8 sm:mb-10 leading-relaxed max-w-lg">
               Anton has built a significant digital footprint, engaging with a global audience of motorsport enthusiasts, young drivers, and automotive brands.
             </p>
             
-            <div className="grid grid-cols-2 gap-8">
+            <div className="grid grid-cols-2 gap-4 sm:gap-8">
               {[
                 { icon: Users, label: 'Total Reach', value: '120K+' },
                 { icon: Globe2, label: 'Countries', value: '45+' },
@@ -50,7 +50,7 @@ export const DigitalAudience = () => {
             <div className="aspect-square glass rounded-full p-12 flex items-center justify-center relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-accent/20 to-transparent opacity-50" />
               <div className="text-center relative z-10">
-                <div className="text-8xl font-black text-white tracking-tighter mb-2">88K</div>
+                <div className="text-6xl sm:text-8xl font-black text-white tracking-tighter mb-2">88K</div>
                 <div className="text-accent font-bold uppercase tracking-[0.4em] text-sm">Followers</div>
                 <div className="mt-8 flex justify-center gap-2">
                   {[1, 2, 3, 4, 5].map((i) => (

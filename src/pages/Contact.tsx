@@ -11,7 +11,7 @@ export const Contact = () => {
   };
 
   return (
-    <div className="pt-32 pb-20 px-6">
+    <div className="pt-24 sm:pt-32 pb-16 sm:pb-20 px-4 sm:px-6">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -19,13 +19,13 @@ export const Contact = () => {
           className="mb-20"
         >
           <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">Get In Touch</span>
-          <h1 className="text-6xl md:text-9xl font-black tracking-tighter leading-none mb-12">
+          <h1 className="text-4xl sm:text-6xl md:text-9xl font-black tracking-tighter leading-none mb-8 sm:mb-12">
             CONTACT <span className="text-accent italic">ANTON</span>
           </h1>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-20">
             <div>
-              <p className="text-2xl text-white font-bold mb-12 leading-tight tracking-tight">
+              <p className="text-xl sm:text-2xl text-white font-bold mb-8 sm:mb-12 leading-tight tracking-tight">
                 For sponsorship inquiries, media requests, or general questions, please use the form or contact information below.
               </p>
               
@@ -59,7 +59,7 @@ export const Contact = () => {
               </div>
             </div>
 
-            <div className="bg-secondary p-8 md:p-12 rounded-sm border border-white/5 relative">
+            <div className="bg-secondary p-5 sm:p-8 md:p-12 rounded-sm border border-white/5 relative">
               {submitted ? (
                 <motion.div
                   initial={{ opacity: 0, scale: 0.9 }}

@@ -19,7 +19,7 @@ export const Navbar = () => {
   return (
     <nav
       className={cn(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4',
+        'fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-4 sm:px-6 py-4',
         scrolled ? 'bg-primary/80 backdrop-blur-lg border-b border-white/10 py-3' : 'bg-transparent'
       )}
     >
@@ -72,7 +72,7 @@ export const Navbar = () => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 right-0 bg-secondary border-b border-white/10 p-6 md:hidden flex flex-col gap-4"
+            className="absolute top-full left-0 right-0 bg-secondary/95 backdrop-blur-lg border-b border-white/10 p-6 md:hidden flex flex-col gap-1"
           >
             {NAV_ITEMS.map((item) => (
               <Link
@@ -80,7 +80,7 @@ export const Navbar = () => {
                 to={item.path}
                 onClick={() => setIsOpen(false)}
                 className={cn(
-                  'text-lg font-bold uppercase tracking-tighter flex items-center justify-between',
+                  'text-lg font-bold uppercase tracking-tighter flex items-center justify-between py-3 border-b border-white/5',
                   location.pathname === item.path ? 'text-accent' : 'text-white'
                 )}
               >
@@ -88,6 +88,13 @@ export const Navbar = () => {
                 <ChevronRight className="w-4 h-4 opacity-50" />
               </Link>
             ))}
+            <Link
+              to="/contact"
+              onClick={() => setIsOpen(false)}
+              className="mt-4 bg-accent text-primary px-8 py-3 rounded-sm font-black uppercase tracking-widest text-xs text-center hover:bg-white transition-all"
+            >
+              Partner With Anton
+            </Link>
           </motion.div>
         )}
       </AnimatePresence>

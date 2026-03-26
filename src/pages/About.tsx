@@ -1,9 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { IMAGES } from '../images';
 
 export const About = () => {
   return (
-    <div className="pt-32 pb-20 px-6">
+    <div className="pt-24 sm:pt-32 pb-16 sm:pb-20 px-4 sm:px-6">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -11,27 +12,33 @@ export const About = () => {
           className="mb-20"
         >
           <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">The Bio</span>
-          <h1 className="text-6xl md:text-9xl font-black tracking-tighter leading-none mb-12">
+          <h1 className="text-4xl sm:text-6xl md:text-9xl font-black tracking-tighter leading-none mb-8 sm:mb-12">
             ABOUT <span className="text-accent italic">ANTON</span>
           </h1>
           
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-20">
-            <div className="space-y-8 text-slate-300 text-lg leading-relaxed">
-              <p>
-                Anton Morsing is a professional racing driver with a clear vision: to reach the pinnacle of motorsport. 
-                His journey is defined by a relentless pursuit of speed, technical precision, and an unwavering commitment to his craft.
-              </p>
-              <p>
-                Starting in karting at a young age, Anton quickly demonstrated the natural talent and mental fortitude required to succeed in one of the world's most competitive sports. 
-                Today, he is building a comprehensive personal brand that bridges the gap between high-performance racing and modern digital engagement.
-              </p>
-              <p>
-                Beyond the track, Anton is a dedicated athlete who understands the importance of discipline, physical conditioning, and commercial professionalism. 
-                He works closely with partners to deliver value that extends far beyond a logo on a car.
-              </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 sm:gap-20">
+            <div className="space-y-8">
+              <div className="aspect-[4/5] rounded-sm overflow-hidden border border-white/10">
+                <img src={IMAGES.podiumPortrait} alt="Anton Morsing" className="w-full h-full object-cover" />
+              </div>
             </div>
-            
-            <div className="space-y-12">
+
+            <div className="space-y-8">
+              <div className="text-slate-300 text-lg leading-relaxed space-y-6">
+                <p>
+                  Anton Morsing is a professional racing driver with a clear vision: to reach the pinnacle of motorsport. 
+                  His journey is defined by a relentless pursuit of speed, technical precision, and an unwavering commitment to his craft.
+                </p>
+                <p>
+                  Starting in karting at a young age, Anton quickly demonstrated the natural talent and mental fortitude required to succeed in one of the world's most competitive sports. 
+                  Today, he is building a comprehensive personal brand that bridges the gap between high-performance racing and modern digital engagement.
+                </p>
+                <p>
+                  Beyond the track, Anton is a dedicated athlete who understands the importance of discipline, physical conditioning, and commercial professionalism. 
+                  He works closely with partners to deliver value that extends far beyond a logo on a car.
+                </p>
+              </div>
+
               <div>
                 <h3 className="text-2xl font-black mb-6 tracking-tighter text-white">CORE VALUES</h3>
                 <div className="grid grid-cols-1 gap-4">
@@ -49,7 +56,7 @@ export const About = () => {
 
         {/* Timeline */}
         <div className="py-20 border-t border-white/5">
-          <h2 className="text-4xl font-black mb-16 tracking-tighter">RACING <span className="text-accent italic">JOURNEY</span></h2>
+          <h2 className="text-3xl sm:text-4xl font-black mb-10 sm:mb-16 tracking-tighter">RACING <span className="text-accent italic">JOURNEY</span></h2>
           <div className="space-y-12">
             {[
               { year: 'Early Years', title: 'Karting Foundations', text: 'Developing the fundamental skills and race craft in national and international karting competitions.' },

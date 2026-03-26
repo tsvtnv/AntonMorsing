@@ -1,10 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Trophy, Calendar, MapPin, Flag } from 'lucide-react';
+import { IMAGES } from '../images';
 
 export const RacingProfile = () => {
   return (
-    <div className="pt-32 pb-20 px-6">
+    <div className="pt-24 sm:pt-32 pb-16 sm:pb-20 px-4 sm:px-6">
       <div className="max-w-7xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -12,15 +13,15 @@ export const RacingProfile = () => {
           className="mb-20"
         >
           <span className="text-accent text-xs font-bold uppercase tracking-[0.3em] mb-4 block">The Stats</span>
-          <h1 className="text-6xl md:text-9xl font-black tracking-tighter leading-none mb-12">
+          <h1 className="text-4xl sm:text-6xl md:text-9xl font-black tracking-tighter leading-none mb-8 sm:mb-12">
             RACING <span className="text-accent italic">PROFILE</span>
           </h1>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
             <div className="md:col-span-1">
-              <div className="bg-secondary p-8 rounded-sm border border-white/5 sticky top-32">
+              <div className="bg-secondary p-5 sm:p-8 rounded-sm border border-white/5 sticky top-24 sm:top-32">
                 <div className="aspect-square bg-primary rounded-sm overflow-hidden mb-8 border border-white/10">
-                  <img src="https://picsum.photos/seed/helmet/600/600" alt="Helmet" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                  <img src={IMAGES.podiumFull} alt="Anton Morsing" className="w-full h-full object-cover" />
                 </div>
                 <div className="space-y-6">
                   {[
@@ -40,7 +41,7 @@ export const RacingProfile = () => {
 
             <div className="md:col-span-2 space-y-12">
               <section>
-                <h3 className="text-3xl font-black mb-8 tracking-tighter flex items-center gap-3">
+                <h3 className="text-2xl sm:text-3xl font-black mb-6 sm:mb-8 tracking-tighter flex items-center gap-3">
                   <Trophy className="text-accent" />
                   CAREER HIGHLIGHTS
                 </h3>
@@ -51,7 +52,7 @@ export const RacingProfile = () => {
                     "Fastest Lap Award - National Karting Series",
                     "Official Driver for Racar Motorsport",
                   ].map((item, i) => (
-                    <div key={i} className="p-6 bg-secondary border border-white/5 rounded-sm flex items-center gap-6 group hover:border-accent/30 transition-all">
+                    <div key={i} className="p-4 sm:p-6 bg-secondary border border-white/5 rounded-sm flex items-center gap-4 sm:gap-6 group hover:border-accent/30 transition-all">
                       <div className="text-accent font-black text-2xl italic">0{i+1}</div>
                       <div className="text-white font-bold uppercase tracking-tight">{item}</div>
                     </div>
@@ -60,7 +61,7 @@ export const RacingProfile = () => {
               </section>
 
               <section>
-                <h3 className="text-3xl font-black mb-8 tracking-tighter flex items-center gap-3">
+                <h3 className="text-2xl sm:text-3xl font-black mb-6 sm:mb-8 tracking-tighter flex items-center gap-3">
                   <Calendar className="text-accent" />
                   SEASON SCHEDULE
                 </h3>
@@ -71,7 +72,7 @@ export const RacingProfile = () => {
                     { date: 'JUN 14-16', track: 'Ring Djursland', event: 'Summer Trophy', status: 'Upcoming' },
                     { date: 'AUG 02-04', track: 'Copenhagen', event: 'Grand Prix', status: 'Upcoming' },
                   ].map((item, i) => (
-                    <div key={i} className="p-6 bg-secondary border border-white/5 rounded-sm flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div key={i} className="p-4 sm:p-6 bg-secondary border border-white/5 rounded-sm flex flex-col md:flex-row justify-between items-start md:items-center gap-4 sm:gap-6">
                       <div className="flex items-center gap-6 w-full md:w-auto">
                         <div className="text-accent font-black text-xl italic w-24">{item.date}</div>
                         <div>

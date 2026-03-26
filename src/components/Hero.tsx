@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { IMAGES } from '../images';
 
 export const Hero = () => {
   return (
@@ -10,14 +11,14 @@ export const Hero = () => {
       <div className="absolute inset-0 z-0">
         <motion.img
           initial={{ scale: 1.2, opacity: 0 }}
-          animate={{ scale: 1.05, opacity: 0.4 }}
+          animate={{ scale: 1.05, opacity: 0.5 }}
           transition={{ duration: 2, ease: "easeOut" }}
-          src="https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&q=80&w=2070"
+          src={IMAGES.hero}
           alt="Racing background"
           className="w-full h-full object-cover animate-pulse-slow"
           referrerPolicy="no-referrer"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-primary/90 via-primary/40 to-primary" />
+        <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/50 to-primary" />
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 text-center">
@@ -34,11 +35,11 @@ export const Hero = () => {
           >
             Elite Racing Driver
           </motion.span>
-          <h1 className="text-5xl sm:text-7xl md:text-9xl font-black tracking-tighter mb-6 leading-[0.85] text-white">
+          <h1 className="text-4xl sm:text-7xl md:text-9xl font-black tracking-tighter mb-6 leading-[0.85] text-white">
             ANTON <br />
             <span className="text-accent italic">MORSING</span>
           </h1>
-          <p className="text-slate-400 text-base md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed font-light px-4">
+          <p className="text-slate-400 text-sm sm:text-base md:text-xl max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed font-light px-2 sm:px-4">
             A high-performance personal brand built for the next generation of motorsport. 
             Showcasing the journey from karting to the global stage.
           </p>
@@ -46,14 +47,14 @@ export const Hero = () => {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 px-4">
             <Link
               to="/contact"
-              className="w-full sm:w-auto bg-accent text-primary px-10 py-4 rounded-sm font-black uppercase tracking-widest hover:bg-white transition-all flex items-center justify-center gap-2 group shadow-lg shadow-accent/20"
+              className="w-full sm:w-auto bg-accent text-primary px-8 sm:px-10 py-3 sm:py-4 rounded-sm font-black uppercase tracking-widest text-xs sm:text-sm hover:bg-white transition-all flex items-center justify-center gap-2 group shadow-lg shadow-accent/20"
             >
               Partner With Anton
               <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </Link>
             <Link
               to="/racing"
-              className="w-full sm:w-auto bg-white/5 backdrop-blur-sm border border-white/10 text-white px-10 py-4 rounded-sm font-black uppercase tracking-widest hover:bg-white/10 transition-all"
+              className="w-full sm:w-auto bg-white/5 backdrop-blur-sm border border-white/10 text-white px-8 sm:px-10 py-3 sm:py-4 rounded-sm font-black uppercase tracking-widest text-xs sm:text-sm hover:bg-white/10 transition-all"
             >
               Racing Profile
             </Link>
