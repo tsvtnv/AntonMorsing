@@ -1,44 +1,35 @@
-<h1 align="center">👤 Anton Morsing</h1>
+# Anton Morsing
 
-<p align="center">
-  <strong>Client website for Anton Morsing — open source, built by TsvWeb</strong>
-</p>
+A website design for Danish racing driver Anton Morsing, in near-black with one bright green.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white">
-  <img src="https://img.shields.io/badge/Open%20Source-MIT-yellow?style=flat-square">
-</p>
+![Home page: Anton Morsing's name in white and green over a darkened photo of his single-seater](docs/readme/home.webp)
 
----
+It has six pages: home, about, racing, sponsors, media and contact. The racing profile is the one to look at first. It puts a driver card beside career highlights and the season schedule.
 
-## ✨ What is this?
+![Racing Profile page: a photo and facts about Anton next to a numbered list of career highlights](docs/readme/racing-profile.webp)
 
-The website for Anton Morsing, designed and built by TsvWeb. Open-sourced as a portfolio example of our work.
+## Status
 
-## 🛠 Tech Stack
+This is the code of our version, kept as an example of the work. The site now at antonmorsing.com is a different one. Some content here was never final: the partner logos in `src/constants.ts` are placeholders, and the contact form shows a thank-you message without sending anything.
 
-| Layer | Technology |
-|---|---|
-| Framework | React + Vite |
-| Language | TypeScript |
-| Styling | Tailwind CSS |
-
-## 🚀 Getting Started
+## Run it
 
 ```bash
 git clone https://github.com/tsvtnv/AntonMorsing.git
 cd AntonMorsing
 npm install
-cp .env.example .env.local
 npm run dev
 ```
 
-## 📄 License
+Open http://localhost:3000. You don't need an `.env` file.
 
-MIT — free to use, modify, and distribute.
+## Files
 
----
+- `src/pages/`: one file per page
+- `src/components/`: the parts of the home page, such as the hero, stats and latest results
+- `src/images.ts`: every photo address in one place
+- `src/constants.ts`: menu, figures and partners
 
-<p align="center">Made by <a href="https://tsvweb.com"><strong>tsvweb.com</strong></a> · Birmingham, UK 🇬🇧</p>
+React, TypeScript, Vite, Tailwind CSS and Framer Motion.
+
+Licence: MIT. Built by [Octelis](https://octelis.com) (formerly TsvWeb).
